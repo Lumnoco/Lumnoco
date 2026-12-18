@@ -6,6 +6,7 @@ Product manager and prototyper for emerging tech. I make new technology usable t
 
 ## What I build in my free time
 
+- **[Exact Extract](https://github.com/Lumnoco/exact-extract)**: an open-source iPad and iPhone app for the Wendougee Lita LA espresso machine. It talks to the machine directly over Bluetooth to show shots live, upload brew curves, and start and stop shots, with no account or cloud ([try the demo](https://kevanbarsky.com/projects/exact-extract/))
 - **[kevanbarsky.com](https://github.com/Lumnoco/kevanbarsky.com)**: my scroll-driven 3D portfolio (Astro + three.js)
 - **[bag-designer](https://github.com/Lumnoco/bag-designer)**: a parametric pattern drafter for technical-fabric bags and cycling tops that runs in the browser
 - **[Clean-View](https://github.com/Lumnoco/Clean-View)**: a cleaner route viewer for Garmin bike computers (Connect IQ, Monkey C)
