@@ -13,5 +13,5 @@ Product manager and prototyper for emerging tech. I make new technology usable t
 
 ## Open-source contributions
 
-- [KOLibby.koplugin #2](https://github.com/kolibby/KOLibby.koplugin/pull/2) (merged)
+- [KOLibby.koplugin #2](https://github.com/kolibby/KOLibby.koplugin/pull/2)
 - [kindle-cli #1](https://github.com/seapy/kindle-cli/pull/1) and [#2](https://github.com/seapy/kindle-cli/pull/2)
